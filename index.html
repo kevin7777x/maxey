@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAXEY 智慧門鎖｜電腦版預覽</title>
+<meta name="claude:search" content="MAXEY 智慧門鎖概念品牌的電腦版商品介紹網站預覽。往下捲動依序看到首屏主視覺、人臉與掌靜脈雙生物辨識情境、產品細節三欄特寫、七模組爆炸圖與可播放的拆解動畫，以及安裝前須知的四張門照拍攝指引。深炭黑底、冰藍點綴、暖灰白區塊，類似高端家電或智慧家居品牌的產品頁。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --ink:#111619;      /* 深炭黑 */
+  --ink-2:#161c20;
+  --card:#1b2227;
+  --line:#2a3238;
+  --ice:#9fd8f2;      /* 冰藍 */
+  --ice-deep:#2f7fa6;
+  --warm:#f3f1ea;     /* 暖灰白 */
+  --mist:#dde9ea;
+  --txt:#eef0ee;
+  --mute:#9aa6ac;
+  --pad:clamp(20px,4.5vw,90px);
+  --max:1740px;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--txt);font:400 17px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.wrap{width:100%;max-width:calc(var(--max) + var(--pad)*2);margin:0 auto;padding:0 var(--pad)}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(17,22,25,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.logo img{height:26px;width:auto}
+nav{display:flex;gap:clamp(20px,3vw,56px);font-size:16px;color:var(--mute)}
+nav{flex:none}
+nav a{padding:8px 2px;white-space:nowrap;transition:color .2s}
+nav a:hover,nav a:focus-visible{color:var(--txt)}
+.btn{display:inline-flex;width:auto;max-width:max-content;white-space:nowrap;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:10px;font:500 17px/1 "Noto Sans TC",sans-serif;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:focus-visible,nav a:focus-visible,.play:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.btn-ice{background:var(--ice);color:#0d1a21}
+.btn-ice:hover{background:#b9e4f7;transform:translateY(-1px);box-shadow:0 10px 30px rgba(159,216,242,.18)}
+.btn-line{background:transparent;color:var(--txt);border:1px solid rgba(159,216,242,.45);min-height:44px;padding:0 20px;font-size:15px}
+.btn-line:hover{border-color:var(--ice);color:var(--ice)}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 76px);display:flex;align-items:center;background:radial-gradient(ellipse 60% 75% at 74% 50%,#1e2226 0%,#1a1e22 35%,var(--ink) 80%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px;padding-top:40px;padding-bottom:40px}
+.eyebrow{font-size:15px;font-weight:500;color:var(--ice);letter-spacing:.06em}
+.hero h1{font-size:clamp(52px,5.6vw,112px);line-height:1.08;font-weight:900;letter-spacing:.01em;margin:28px 0 36px}
+.hero .sub{font-size:clamp(24px,2vw,38px);font-weight:700;line-height:1.35}
+.hero .lead{font-size:clamp(17px,1.15vw,21px);color:#c3cacd;margin:18px 0 44px}
+.hero .note{margin-top:64px;font-size:13px;color:#7d888e;letter-spacing:.08em}
+.hero-media{display:flex;justify-content:center;align-items:center;height:calc(100vh - 76px - 80px);min-height:560px;max-height:960px}
+.hero-media img{height:100%;width:auto;object-fit:contain;
+  -webkit-mask-image:radial-gradient(ellipse 48% 50% at 50% 50%,#000 62%,transparent 100%);
+  mask-image:radial-gradient(ellipse 48% 50% at 50% 50%,#000 62%,transparent 100%)}
+
+/* sections */
+section{padding:clamp(72px,8vw,150px) 0}
+.label{font-size:15px;font-weight:700;color:var(--ice);margin-bottom:22px}
+h2{font-size:clamp(34px,3vw,56px);line-height:1.15;font-weight:900}
+.intro{font-size:clamp(18px,1.3vw,24px);color:var(--mute);margin-top:14px}
+
+.scene{background:var(--warm);color:#1a2024}
+.scene .label{color:var(--ice-deep)}
+.scene figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(30,30,20,.16)}
+.scene img{width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover}
+
+.concept{background:#0d1217;padding:clamp(56px,6vw,110px) 0;border-top:1px solid #1b232a;border-bottom:1px solid #1b232a}
+.concept img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.details .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.6vw,32px);margin-top:clamp(40px,4vw,72px)}
+.card{background:var(--card);border-radius:16px;overflow:hidden;transition:transform .35s ease}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.card div{padding:clamp(24px,2vw,38px) 20px clamp(28px,2.4vw,44px);text-align:center}
+.card h3{font-size:clamp(24px,1.8vw,34px);font-weight:700}
+.card p{color:var(--mute);margin-top:6px;font-size:clamp(16px,1.05vw,19px)}
+
+.structure{border-top:1px solid var(--line)}
+.stage{position:relative;margin-top:clamp(40px,4vw,72px);border-radius:16px;overflow:hidden;background:#1e252c;aspect-ratio:16/9}
+.stage img,.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.stage video{opacity:0;pointer-events:none;transition:opacity .4s}
+.stage.playing video{opacity:1;pointer-events:auto}
+.stage.playing img,.stage.playing .play{opacity:0;pointer-events:none}
+.play{position:absolute;right:clamp(16px,2vw,36px);bottom:clamp(16px,2vw,36px);display:flex;align-items:center;gap:14px;min-height:56px;padding:0 26px 0 12px;border-radius:40px;border:1px solid rgba(159,216,242,.5);background:rgba(13,18,23,.78);color:var(--txt);font:500 16px "Noto Sans TC",sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:opacity .3s,background .2s}
+.play:hover{background:rgba(25,40,50,.92)}
+.play i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ice)}
+.play i::after{content:"";margin-left:3px;border-left:12px solid #0d1a21;border-top:8px solid transparent;border-bottom:8px solid transparent}
+.caption{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:15px;color:var(--mute)}
+.caption button{background:none;border:0;color:var(--ice);font:inherit;cursor:pointer;padding:6px 0}
+.caption button[hidden]{display:none}
+
+.presale{background:var(--mist);color:#142028}
+.presale .label{color:var(--ice-deep)}
+.presale .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px}
+.presale h2{font-size:clamp(36px,3.2vw,60px)}
+.presale .intro{color:#45555e}
+.presale .act{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.btn-dark{background:#13202a;color:#fff;min-height:64px;padding:0 40px;font-size:19px}
+.btn-dark:hover{background:#1d3240;transform:translateY(-1px)}
+.next{font-size:15px;color:#566870}
+.soon{grid-column:1/-1;font-size:15px;color:#2c4a5a;background:rgba(255,255,255,.55);border-radius:10px;padding:14px 18px}
+
+
+.guide{background:var(--ink);padding-bottom:0;border-top:1px solid var(--line)}
+.sublabel{font-size:16px;font-weight:700;color:var(--ice);margin:clamp(36px,3vw,56px) 0 18px}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,28px)}
+.door{background:var(--card);border-radius:14px;overflow:hidden;position:relative}
+.door img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.door b{position:absolute;top:14px;left:14px;background:rgba(17,30,38,.88);color:var(--ice);font-size:15px;padding:4px 10px;border-radius:6px}
+.door div{padding:clamp(16px,1.4vw,26px) clamp(18px,1.6vw,30px) clamp(20px,1.6vw,30px)}
+.door h3{font-size:clamp(20px,1.6vw,30px);font-weight:700}
+.door p{color:var(--mute);margin-top:4px;font-size:clamp(15px,1vw,18px)}
+.guide-end{background:var(--mist);color:#142028;margin-top:clamp(56px,6vw,110px);padding:clamp(48px,5vw,90px) 0 28px}
+.guide-end .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px}
+.guide-end h3{font-size:clamp(26px,2.2vw,40px);font-weight:900;line-height:1.2}
+.guide-end p{color:#45555e;margin-top:10px;font-size:clamp(16px,1.1vw,20px)}
+.checklist{grid-column:1/-1;margin:0;padding:18px 22px 18px 44px;background:rgba(255,255,255,.6);border-radius:12px;line-height:2}
+.guide-note{display:block;margin-top:40px;font-size:13px;color:#566870!important}
+footer{background:var(--ink);padding:44px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
+footer img{height:22px;width:auto}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
+
+/* 較窄的視窗（手機版線稿另定，這裡只防止破版） */
+@media (max-width:900px){
+  nav{display:none}
+  header .wrap{height:64px}
+  .logo img{height:20px}
+  .hero{min-height:0}
+  .hero .wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:4px;padding-top:36px;padding-bottom:44px}
+  .eyebrow{font-size:12px}
+  .hero h1{font-size:clamp(34px,10vw,64px);margin:14px 0 18px}
+  .hero .sub{font-size:clamp(17px,4.6vw,28px)}
+  .hero .lead{font-size:14px;margin:10px 0 22px}
+  .hero .btn-ice{min-height:44px;padding:0 18px;font-size:15px}
+  .hero .note{margin-top:28px;font-size:11px}
+  .hero-media{height:auto;min-height:0;max-height:none}
+  .hero-media img{height:auto;width:100%}
+  .concept .wrap{padding:0 12px}
+  .play{padding:0 18px 0 8px;min-height:48px;font-size:15px}
+  .stage{border-radius:12px}
+  .details .grid{grid-template-columns:1fr}
+  .presale .wrap{grid-template-columns:1fr}
+  .doors{grid-template-columns:1fr}
+  .guide-end .wrap{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="MAXEY 回到頂端"><img src="assets/maxey-wordmark.svg" alt="MAXEY" width="1250" height="164"></a>
+    <nav aria-label="主選單">
+      <a href="#top">產品介紹</a>
+      <a href="#biometrics">辨識功能</a>
+      <a href="#details">設計細節</a>
+    </nav>
+    <a class="btn btn-line" href="#install-guide" data-open-guide>安裝須知 →</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title" style="padding:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">SMART ENTRY / 智慧生活</p>
+        <h1 id="hero-title">歸家<br>從容自若</h1>
+        <p class="sub">人臉 × 掌靜脈<br>雙生物辨識</p>
+        <p class="lead">不用找鑰匙，讓家認得你。</p>
+        <a class="btn btn-ice" href="#biometrics">探索產品特色 <span aria-hidden="true">↓</span></a>
+        <p class="note">DESIGN CONCEPT / BLACK TITANIUM</p>
+      </div>
+      <div class="hero-media">
+        <img src="assets/hero-lock.webp" alt="MAXEY 智慧門鎖，霧面黑鈦鎖體、黑色玻璃感應面板與 S 型握把" width="1040" height="1880" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="biometrics" aria-labelledby="scene-label">
+    <div class="wrap">
+      <p class="label" id="scene-label">雙生物辨識</p>
+      <figure class="rv">
+        <img src="assets/scene-dual.webp" alt="左：女性面向門鎖進行人臉辨識；右：手掌靠近感應區進行掌靜脈辨識" width="1672" height="941" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="concept" aria-labelledby="concept-title">
+    <div class="wrap">
+      <h2 class="sr" id="concept-title">人臉 × 掌靜脈辨識</h2>
+      <img class="rv" src="assets/concept-biometrics.webp" alt="人臉 × 掌靜脈辨識概念圖：看一眼，或伸出手，不用翻包找鑰匙。左為人臉辨識，右為掌靜脈辨識。辨識畫面為示意，非功能實測。" width="1920" height="1080" loading="lazy">
+    </div>
+  </section>
+
+  <section class="details" id="details" aria-labelledby="details-title">
+    <div class="wrap">
+      <p class="label">產品細節</p>
+      <h2 id="details-title">讓設計本身說話。</h2>
+      <p class="intro">每一道曲線，都更接近生活。</p>
+      <div class="grid">
+        <article class="card rv"><img src="assets/detail-titanium.webp" alt="霧面黑鈦鎖體上緣特寫" width="1120" height="1120" loading="lazy"><div><h3>霧面黑鈦</h3><p>外觀材質</p></div></article>
+        <article class="card rv"><img src="assets/detail-glass.webp" alt="黑色玻璃感應面板整片特寫" width="1120" height="1120" loading="lazy"><div><h3>黑色玻璃</h3><p>感應面板</p></div></article>
+        <article class="card rv"><img src="assets/detail-scurve.webp" alt="S 型曲面握把完整曲線特寫" width="1120" height="1120" loading="lazy"><div><h3>S 型曲面</h3><p>自然貼合掌心的曲線</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="structure" id="structure" aria-labelledby="structure-title">
+    <div class="wrap">
+      <p class="label">結構設計</p>
+      <h2 id="structure-title">看得見的設計細節。</h2>
+      <p class="intro">七個模組，從外觀深入結構概念。</p>
+      <div class="stage rv" id="stage">
+        <img src="assets/exploded.webp" alt="MAXEY 七模組精密拆解：室外鎖體、玻璃面板與感應模組、主機電路板、金屬支撐結構、鎖舌機構、電池模組、室內鎖體" width="2560" height="1440" loading="lazy">
+        <video id="vid" src="assets/exploded-60fps.mp4" preload="metadata" playsinline muted controls width="1920" height="1080"></video>
+        <button class="play" id="play" type="button"><i aria-hidden="true"></i>播放拆解動畫</button>
+      </div>
+      <div class="caption">
+        <span>七模組結構概念示意，非工程驗證或實測規格。</span>
+        <button type="button" id="back" hidden>回到拆解圖</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="presale" id="install" aria-labelledby="presale-title">
+    <div class="wrap">
+      <div>
+        <p class="label">售前引導</p>
+        <h2 id="presale-title">適不適合你的家？</h2>
+        <p class="intro">先確認門型、厚度與安裝位置。</p>
+      </div>
+      <div class="act">
+        <a class="btn btn-dark" href="#install-guide" data-open-guide aria-controls="install-guide">了解安裝前須知 <span aria-hidden="true">→</span></a>
+        <p class="next">下一步 / 門型拍照指引</p>
+      </div>
+          </div>
+  </section>
+
+  <section class="guide" id="install-guide" aria-labelledby="guide-title" hidden>
+    <div class="wrap">
+      <p class="label">安裝前須知</p>
+      <h2 id="guide-title">安裝前，先拍四張門照。</h2>
+      <p class="intro">從門型、現有鎖具到門厚，先確認安裝條件。</p>
+      <p class="sublabel">拍攝指引</p>
+      <div class="doors">
+        <article class="door"><b>01</b><img src="assets/door-1.webp" alt="從門外拍下整扇門" width="720" height="540" loading="lazy"><div><h3>外側整扇門</h3><p>站在門外，拍到完整門扇與門框。</p></div></article>
+        <article class="door"><b>02</b><img src="assets/door-2.webp" alt="從門內拍下整扇門與鎖具" width="720" height="540" loading="lazy"><div><h3>內側整扇門</h3><p>站在門內，拍到鎖具及開門方向。</p></div></article>
+        <article class="door"><b>03</b><img src="assets/door-3.webp" alt="門打開後的門側與門框" width="720" height="540" loading="lazy"><div><h3>門側與鎖舌</h3><p>打開門，拍清楚門側及相鄰門框。</p></div></article>
+        <article class="door"><b>04</b><img src="assets/door-4.webp" alt="用尺量門厚的特寫" width="720" height="540" loading="lazy"><div><h3>門厚量測</h3><p>用尺靠在門扇邊緣，讓刻度清楚。</p></div></article>
+      </div>
+    </div>
+    <div class="guide-end">
+      <div class="wrap">
+        <div>
+          <h3>確認後，再決定是否適合安裝。</h3>
+          <p>保留原始門照與量測資訊，供專業人員評估。</p>
+        </div>
+        <button class="btn btn-dark" type="button" id="checklist-btn" aria-expanded="false" aria-controls="checklist">查看拍照清單</button>
+        <ol class="checklist" id="checklist" hidden><li>外側整扇門：站在門外，拍到完整門扇與門框。</li><li>內側整扇門：站在門內，拍到鎖具及開門方向。</li><li>門側與鎖舌：打開門，拍清楚門側及相鄰門框。</li><li>門厚量測：用尺靠在門扇邊緣，讓刻度清楚。</li></ol>
+      </div>
+      <p class="wrap guide-note">自主概念品牌｜非實測安裝規格｜示範照片為情境模擬</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/maxey-wordmark.svg" alt="MAXEY" width="1250" height="164">
+    <span>MAXEY 為虛構概念品牌｜非真實販售產品</span>
+  </div>
+</footer>
+
+<script>
+{
+  const stage = document.getElementById('stage');
+  const vid = document.getElementById('vid');
+  const play = document.getElementById('play');
+  const back = document.getElementById('back');
+  const showStill = () => { vid.pause(); stage.classList.remove('playing'); back.hidden = true; };
+  play.addEventListener('click', () => {
+    stage.classList.add('playing'); back.hidden = false;
+    vid.currentTime = 0;
+    const p = vid.play(); if (p && p.catch) p.catch(() => {});
+  });
+  back.addEventListener('click', showStill);
+  vid.addEventListener('ended', showStill);
+
+  const list = document.getElementById('checklist');
+  const cBtn = document.getElementById('checklist-btn');
+  cBtn.addEventListener('click', () => {
+    list.hidden = !list.hidden;
+    cBtn.setAttribute('aria-expanded', String(!list.hidden));
+    cBtn.textContent = list.hidden ? '查看拍照清單' : '收起拍照清單';
+  });
+
+  const guideSec = document.getElementById('install-guide');
+  const openGuide = (scroll) => {
+    guideSec.hidden = false;
+    if (scroll) guideSec.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  document.querySelectorAll('[data-open-guide]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); openGuide(true);
+    try { history.replaceState(null, '', '#install-guide'); } catch (_) {}
+  }));
+  if (location.hash === '#install-guide') openGuide(true);
+  addEventListener('hashchange', () => { if (location.hash === '#install-guide') openGuide(true); });
+
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
